@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "حالة الرفع (Nominativ) في اللغة الألمانية تُستخدم عندما يكون الاسم هو الفاعل في الجملة. الفاعل هو الشخص أو الشيء الذي يقوم بالفعل. السؤال الذي يساعد على التعرف عليه هو: من؟ (Wer?) أو ماذا؟ (Was?).",
+    "de": "Der Nominativ ist der Fall für das Subjekt im Satz. Das Subjekt ist die Person oder Sache, die die Handlung ausführt. Fragen: Wer? oder Was?"
+  },
+  "questions": [
+    {
+      "sentence": "____ spielt Fußball.",
+      "options": ["Der Junge", "Den Jungen", "Dem Jungen", "Des Jungen"],
+      "correct": 0,
+      "ar": "الصبي يلعب كرة القدم"
+    },
+    {
+      "sentence": "____ ist müde.",
+      "options": ["Die Frau", "Die Frau (Akk)", "Der Frau", "Den Frau"],
+      "correct": 0,
+      "ar": "المرأة متعبة"
+    },
+    {
+      "sentence": "____ lernt Deutsch.",
+      "options": ["Der Schüler", "Den Schüler", "Dem Schüler", "Des Schüler"],
+      "correct": 0,
+      "ar": "التلميذ يتعلم الألمانية"
+    },
+    {
+      "sentence": "____ kommt aus Ägypten.",
+      "options": ["Das Kind", "Dem Kind", "Den Kind", "Des Kind"],
+      "correct": 0,
+      "ar": "الطفل يأتي من مصر"
+    },
+    {
+      "sentence": "____ arbeitet im Büro.",
+      "options": ["Der Mann", "Den Mann", "Dem Mann", "Des Mann"],
+      "correct": 0,
+      "ar": "الرجل يعمل في المكتب"
+    },
+    {
+      "sentence": "____ ist schön.",
+      "options": ["Die Stadt", "Der Stadt", "Den Stadt", "Des Stadt"],
+      "correct": 0,
+      "ar": "المدينة جميلة"
+    },
+    {
+      "sentence": "____ liest ein Buch.",
+      "options": ["Die Lehrerin", "Den Lehrerin", "Dem Lehrerin", "Des Lehrerin"],
+      "correct": 0,
+      "ar": "المعلمة تقرأ كتابًا"
+    },
+    {
+      "sentence": "____ spielt im Garten.",
+      "options": ["Das Kind", "Den Kind", "Dem Kind", "Des Kind"],
+      "correct": 0,
+      "ar": "الطفل يلعب في الحديقة"
+    },
+    {
+      "sentence": "____ ist groß.",
+      "options": ["Der Baum", "Den Baum", "Dem Baum", "Des Baum"],
+      "correct": 0,
+      "ar": "الشجرة كبيرة"
+    },
+    {
+      "sentence": "____ wohnt in Berlin.",
+      "options": ["Die Familie", "Den Familie", "Dem Familie", "Des Familie"],
+      "correct": 0,
+      "ar": "العائلة تعيش في برلين"
+    },
+    {
+      "sentence": "____ trinkt Wasser.",
+      "options": ["Der Mann", "Den Mann", "Dem Mann", "Des Mann"],
+      "correct": 0,
+      "ar": "الرجل يشرب الماء"
+    },
+    {
+      "sentence": "____ ist neu.",
+      "options": ["Das Auto", "Dem Auto", "Den Auto", "Des Auto"],
+      "correct": 0,
+      "ar": "السيارة جديدة"
+    },
+    {
+      "sentence": "____ spielt Klavier.",
+      "options": ["Der Junge", "Den Junge", "Dem Junge", "Des Junge"],
+      "correct": 0,
+      "ar": "الصبي يعزف البيانو"
+    },
+    {
+      "sentence": "____ arbeitet schnell.",
+      "options": ["Die Frau", "Den Frau", "Dem Frau", "Des Frau"],
+      "correct": 0,
+      "ar": "المرأة تعمل بسرعة"
+    },
+    {
+      "sentence": "____ ist freundlich.",
+      "options": ["Der Lehrer", "Den Lehrer", "Dem Lehrer", "Des Lehrer"],
+      "correct": 0,
+      "ar": "المعلم ودود"
+    },
+    {
+      "sentence": "____ fährt nach Hause.",
+      "options": ["Das Mädchen", "Dem Mädchen", "Den Mädchen", "Des Mädchen"],
+      "correct": 0,
+      "ar": "الفتاة تذهب إلى المنزل"
+    },
+    {
+      "sentence": "____ singt ein Lied.",
+      "options": ["Die Sängerin", "Den Sängerin", "Dem Sängerin", "Des Sängerin"],
+      "correct": 0,
+      "ar": "المغنية تغني أغنية"
+    },
+    {
+      "sentence": "____ ist interessant.",
+      "options": ["Das Buch", "Den Buch", "Dem Buch", "Des Buch"],
+      "correct": 0,
+      "ar": "الكتاب ممتع"
+    },
+    {
+      "sentence": "____ lebt in Italien.",
+      "options": ["Der Student", "Den Student", "Dem Student", "Des Student"],
+      "correct": 0,
+      "ar": "الطالب يعيش في إيطاليا"
+    },
+    {
+      "sentence": "____ spielt im Park.",
+      "options": ["Die Kinder", "Der Kinder", "Den Kinder", "Des Kinder"],
+      "correct": 0,
+      "ar": "الأطفال يلعبون في الحديقة"
+    }
+  ]
+}

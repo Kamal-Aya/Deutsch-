@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "في السوبرماركت نتعلم كيفية شراء الأشياء، السؤال عن الأسعار، وطلب المنتجات اليومية مثل الخبز والماء والفواكه. الهدف هو التواصل في مواقف الحياة اليومية.",
+    "de": "Im Supermarkt lernt man, Dinge zu kaufen, nach Preisen zu fragen und alltägliche Produkte wie Brot, Wasser und Obst zu bestellen. Ziel ist die Kommunikation im Alltag."
+  },
+  "questions": [
+    {
+      "sentence": "Ich möchte ____ kaufen.",
+      "options": ["Brot", "Auto", "Haus", "Schule"],
+      "correct": 0,
+      "ar": "أريد أن أشتري خبزًا."
+    },
+    {
+      "sentence": "Wie viel ____ das?",
+      "options": ["kostet", "isst", "geht", "lernt"],
+      "correct": 0,
+      "ar": "كم يكلف هذا؟"
+    },
+    {
+      "sentence": "Ich kaufe ____ im Supermarkt.",
+      "options": ["Obst", "Auto", "Buch", "Stuhl"],
+      "correct": 0,
+      "ar": "أشتري فواكه في السوبرماركت."
+    },
+    {
+      "sentence": "Haben Sie ____?",
+      "options": ["Milch", "Schule", "Haus", "Auto"],
+      "correct": 0,
+      "ar": "هل لديكم حليب؟"
+    },
+    {
+      "sentence": "Ich brauche ____.",
+      "options": ["Wasser", "Fahrrad", "Computer", "Hund"],
+      "correct": 0,
+      "ar": "أحتاج ماء."
+    },
+    {
+      "sentence": "Wo ist ____?",
+      "options": ["das Brot", "der Lehrer", "das Auto", "die Schule"],
+      "correct": 0,
+      "ar": "أين الخبز؟"
+    },
+    {
+      "sentence": "Ich zahle an der ____.",
+      "options": ["Kasse", "Tür", "Straße", "Schule"],
+      "correct": 0,
+      "ar": "أدفع عند الصندوق."
+    },
+    {
+      "sentence": "Ich nehme ____.",
+      "options": ["Äpfel", "Stühle", "Autos", "Häuser"],
+      "correct": 0,
+      "ar": "آخذ تفاحًا."
+    },
+    {
+      "sentence": "Gibt es ____?",
+      "options": ["Tomaten", "Schulen", "Autos", "Lehrer"],
+      "correct": 0,
+      "ar": "هل يوجد طماطم؟"
+    },
+    {
+      "sentence": "Ich suche ____.",
+      "options": ["Reis", "Haus", "Auto", "Hund"],
+      "correct": 0,
+      "ar": "أبحث عن أرز."
+    },
+    {
+      "sentence": "Das kostet ____ Euro.",
+      "options": ["zwei", "gehen", "lernen", "spielen"],
+      "correct": 0,
+      "ar": "هذا يكلف يوروين."
+    },
+    {
+      "sentence": "Ich möchte ____ bezahlen.",
+      "options": ["bar", "schnell", "groß", "alt"],
+      "correct": 0,
+      "ar": "أريد الدفع نقدًا."
+    },
+    {
+      "sentence": "Wo finde ich ____?",
+      "options": ["Zucker", "Auto", "Haus", "Schule"],
+      "correct": 0,
+      "ar": "أين أجد السكر؟"
+    },
+    {
+      "sentence": "Ich nehme auch ____.",
+      "options": ["Bananen", "Stühle", "Autos", "Lehrer"],
+      "correct": 0,
+      "ar": "سآخذ أيضًا موزًا."
+    },
+    {
+      "sentence": "Haben Sie frisches ____?",
+      "options": ["Brot", "Auto", "Haus", "Buch"],
+      "correct": 0,
+      "ar": "هل لديكم خبز طازج؟"
+    },
+    {
+      "sentence": "Ich brauche eine ____.",
+      "options": ["Tasche", "Schule", "Auto", "Straße"],
+      "correct": 0,
+      "ar": "أحتاج حقيبة."
+    },
+    {
+      "sentence": "Ich kaufe das ____.",
+      "options": ["Gemüse", "Auto", "Haus", "Stuhl"],
+      "correct": 0,
+      "ar": "أشتري الخضار."
+    },
+    {
+      "sentence": "Das ist zu ____.",
+      "options": ["teuer", "schnell", "groß", "alt"],
+      "correct": 0,
+      "ar": "هذا غالي جدًا."
+    },
+    {
+      "sentence": "Ich möchte einen ____.",
+      "options": ["Joghurt", "Stuhl", "Computer", "Hund"],
+      "correct": 0,
+      "ar": "أريد ياغورت."
+    },
+    {
+      "sentence": "Danke, auf ____!",
+      "options": ["Wiedersehen", "Haus", "Auto", "Schule"],
+      "correct": 0,
+      "ar": "شكرًا، إلى اللقاء."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "في الشارع نتعلم كيفية السؤال عن الاتجاهات، فهم التعليمات البسيطة، وطلب المساعدة. أهم العبارات: أين؟ إلى اليمين، إلى اليسار، مستقيم. الهدف هو التواصل أثناء التنقل في المدينة.",
+    "de": "Auf der Straße lernt man, nach dem Weg zu fragen, einfache Anweisungen zu verstehen und Hilfe zu bitten. Wichtige Ausdrücke sind: wo?, rechts, links, geradeaus. Ziel ist die Orientierung in der Stadt."
+  },
+  "questions": [
+    {
+      "sentence": "Wo ist die ____?",
+      "options": ["Apotheke", "Schule", "Auto", "Buch"],
+      "correct": 0,
+      "ar": "أين الصيدلية؟"
+    },
+    {
+      "sentence": "Gehen Sie ____.",
+      "options": ["geradeaus", "heute", "langsam", "schön"],
+      "correct": 0,
+      "ar": "اذهبوا مستقيمًا."
+    },
+    {
+      "sentence": "Biegen Sie ____ ab.",
+      "options": ["links", "groß", "alt", "schnell"],
+      "correct": 0,
+      "ar": "انعطف إلى اليسار."
+    },
+    {
+      "sentence": "Biegen Sie ____ ab.",
+      "options": ["rechts", "Buch", "Auto", "Haus"],
+      "correct": 0,
+      "ar": "انعطف إلى اليمين."
+    },
+    {
+      "sentence": "Ich suche den ____.",
+      "options": ["Bahnhof", "Stuhl", "Hund", "Buch"],
+      "correct": 0,
+      "ar": "أبحث عن محطة القطار."
+    },
+    {
+      "sentence": "Wo ist die ____?",
+      "options": ["Bank", "Schule", "Auto", "Straße"],
+      "correct": 0,
+      "ar": "أين البنك؟"
+    },
+    {
+      "sentence": "Entschuldigung, wo ist der ____?",
+      "options": ["Supermarkt", "Hund", "Buch", "Stuhl"],
+      "correct": 0,
+      "ar": "عذرًا، أين السوبرماركت؟"
+    },
+    {
+      "sentence": "Gehen Sie nach ____.",
+      "options": ["links", "heute", "groß", "Auto"],
+      "correct": 0,
+      "ar": "اذهب إلى اليسار."
+    },
+    {
+      "sentence": "Gehen Sie nach ____.",
+      "options": ["rechts", "Buch", "Haus", "Stuhl"],
+      "correct": 0,
+      "ar": "اذهب إلى اليمين."
+    },
+    {
+      "sentence": "Ich brauche Hilfe auf der ____.",
+      "options": ["Straße", "Schule", "Auto", "Haus"],
+      "correct": 0,
+      "ar": "أحتاج مساعدة في الشارع."
+    },
+    {
+      "sentence": "Der Park ist ____ hier.",
+      "options": ["hinter", "vor", "unter", "über"],
+      "correct": 0,
+      "ar": "الحديقة خلف هنا."
+    },
+    {
+      "sentence": "Die Schule ist ____ dem Supermarkt.",
+      "options": ["neben", "groß", "alt", "schnell"],
+      "correct": 0,
+      "ar": "المدرسة بجانب السوبرماركت."
+    },
+    {
+      "sentence": "Wo kann ich ____?",
+      "options": ["parken", "essen", "lernen", "spielen"],
+      "correct": 0,
+      "ar": "أين يمكنني أن أركن السيارة؟"
+    },
+    {
+      "sentence": "Ich gehe ____ Hause.",
+      "options": ["nach", "in", "auf", "bei"],
+      "correct": 0,
+      "ar": "أنا ذاهب إلى المنزل."
+    },
+    {
+      "sentence": "Die Ampel ist ____.",
+      "options": ["rot", "Buch", "Auto", "Haus"],
+      "correct": 0,
+      "ar": "إشارة المرور حمراء."
+    },
+    {
+      "sentence": "Warten Sie ____.",
+      "options": ["bitte", "groß", "schnell", "alt"],
+      "correct": 0,
+      "ar": "انتظر من فضلك."
+    },
+    {
+      "sentence": "Der Bus kommt ____.",
+      "options": ["gleich", "gestern", "morgen", "immer"],
+      "correct": 0,
+      "ar": "الحافلة ستأتي قريبًا."
+    },
+    {
+      "sentence": "Ich stehe an der ____.",
+      "options": ["Bushaltestelle", "Schule", "Auto", "Haus"],
+      "correct": 0,
+      "ar": "أنا أقف في محطة الحافلات."
+    },
+    {
+      "sentence": "Wie komme ich zum ____?",
+      "options": ["Krankenhaus", "Buch", "Stuhl", "Hund"],
+      "correct": 0,
+      "ar": "كيف أصل إلى المستشفى؟"
+    },
+    {
+      "sentence": "Danke für Ihre ____.",
+      "options": ["Hilfe", "Auto", "Haus", "Buch"],
+      "correct": 0,
+      "ar": "شكراً لمساعدتك."
+    }
+  ]
+}

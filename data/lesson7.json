@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "في موضوع عند الطبيب (Beim Arzt) نتعلم كيفية شرح الألم، وصف الأعراض، طلب المساعدة الطبية، وفهم تعليمات الطبيب. يتم استخدام جمل بسيطة ومفيدة للحياة اليومية.",
+    "de": "Beim Arzt lernt man, Schmerzen zu beschreiben, Symptome zu erklären, Hilfe zu bitten und Anweisungen zu verstehen. Es werden einfache und praktische Sätze für den Alltag verwendet."
+  },
+  "questions": [
+    {
+      "sentence": "Reda: Was fehlt Ihnen? Ahmed: ____",
+      "ar": "أشعر بألم في رأسي.",
+      "options": ["Ich habe Kopfschmerzen.", "Ich bin Arzt.", "Ich gehe Schule.", "Ich habe Auto."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wo haben Sie Schmerzen? Ahmed: ____",
+      "ar": "لدي ألم في بطني.",
+      "options": ["Ich habe Bauchschmerzen.", "Ich habe Hunger.", "Ich bin müde.", "Ich gehe nach Hause."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Seit wann haben Sie Schmerzen? Ahmed: ____",
+      "ar": "منذ يومين.",
+      "options": ["Seit zwei Tagen.", "Ich bin zwei Tage.", "Ich habe zwei.", "Gestern gehe ich."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Haben Sie Fieber? Ahmed: ____",
+      "ar": "نعم، لدي حمى.",
+      "options": ["Ja, ich habe Fieber.", "Ich bin Fieber.", "Ich habe Arzt.", "Ich gehe Fieber."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was haben Sie gegessen? Ahmed: ____",
+      "ar": "أكلت شيئًا غير صحي.",
+      "options": ["Ich habe etwas Ungesundes gegessen.", "Ich bin essen.", "Ich habe Arzt gegessen.", "Ich gehe essen."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Sind Sie allergisch? Ahmed: ____",
+      "ar": "لا، لست لدي حساسية.",
+      "options": ["Nein, ich habe keine Allergien.", "Ja ich bin Arzt.", "Ich habe Allergie.", "Ich gehe Allergie."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Nehmen Sie Medikamente? Ahmed: ____",
+      "ar": "لا، لا أتناول أدوية.",
+      "options": ["Nein, ich nehme keine Medikamente.", "Ja ich bin Medizin.", "Ich habe Medikamente.", "Ich gehe Medikamente."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wie fühlen Sie sich? Ahmed: ____",
+      "ar": "لا أشعر أنني بخير.",
+      "options": ["Ich fühle mich nicht gut.", "Ich bin gut.", "Ich habe gut.", "Ich gehe gut."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Haben Sie Husten? Ahmed: ____",
+      "ar": "نعم، لدي سعال.",
+      "options": ["Ja, ich habe Husten.", "Ich bin Husten.", "Ich habe Arzt.", "Ich gehe Husten."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was soll ich machen? Ahmed: ____",
+      "ar": "يجب أن أرتاح.",
+      "options": ["Ich soll mich ausruhen.", "Ich bin arbeiten.", "Ich habe gehen.", "Ich gehe Schule."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Haben Sie Schmerzen im Hals? Ahmed: ____",
+      "ar": "نعم، لدي ألم في الحلق.",
+      "options": ["Ja, ich habe Halsschmerzen.", "Ich bin Hals.", "Ich habe Arzt.", "Ich gehe Hals."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Können Sie schlafen? Ahmed: ____",
+      "ar": "لا، لا أستطيع النوم.",
+      "options": ["Nein, ich kann nicht schlafen.", "Ja ich schlafe.", "Ich bin schlafen.", "Ich gehe schlafen."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Trinken Sie genug Wasser? Ahmed: ____",
+      "ar": "نعم، أشرب الماء.",
+      "options": ["Ja, ich trinke genug Wasser.", "Ich bin Wasser.", "Ich habe Wasser.", "Ich gehe Wasser."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Haben Sie Stress? Ahmed: ____",
+      "ar": "نعم، لدي توتر.",
+      "options": ["Ja, ich habe Stress.", "Ich bin Stress.", "Ich gehe Stress.", "Ich habe Arzt."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was empfehlen Sie? Ahmed: ____",
+      "ar": "أن أذهب إلى الطبيب.",
+      "options": ["Ich soll zum Arzt gehen.", "Ich bin Arzt.", "Ich habe Arzt.", "Ich gehe Schule."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Haben Sie Schmerzen beim Atmen? Ahmed: ____",
+      "ar": "نعم، عند التنفس.",
+      "options": ["Ja, beim Atmen.", "Ich bin atmen.", "Ich habe Atem.", "Ich gehe Atmen."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wie stark sind die Schmerzen? Ahmed: ____",
+      "ar": "الألم قوي.",
+      "options": ["Die Schmerzen sind stark.", "Ich bin stark.", "Ich habe stark.", "Ich gehe stark."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Haben Sie Übelkeit? Ahmed: ____",
+      "ar": "نعم، أشعر بالغثيان.",
+      "options": ["Ja, ich habe Übelkeit.", "Ich bin Übelkeit.", "Ich habe Arzt.", "Ich gehe Übelkeit."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was brauchen Sie? Ahmed: ____",
+      "ar": "أحتاج إلى دواء.",
+      "options": ["Ich brauche Medikamente.", "Ich bin Medizin.", "Ich habe Arzt.", "Ich gehe Medizin."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Fühlen Sie sich besser? Ahmed: ____",
+      "ar": "لا، ليس بعد.",
+      "options": ["Nein, noch nicht.", "Ja ich bin gut.", "Ich habe gut.", "Ich gehe gut."],
+      "correct": 0
+    }
+  ]
+}

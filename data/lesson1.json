@@ -1,0 +1,130 @@
+{
+   "theory": {
+    "ar": "الفعل في اللغة الألمانية يدل على حدث أو حالة، ويتغير شكله حسب الضمائر (ich, du, er/sie/es, wir, ihr, sie). بعض الأفعال غير قياسية مثل haben و sein وهي مهمة جداً في اللغة اليومية.",
+    "de": "Das Verb im Deutschen beschreibt eine Handlung oder einen Zustand und verändert seine Form je nach Personalpronomen (ich, du, er/sie/es, wir, ihr, sie). Einige Verben sind unregelmäßig, wie haben und sein, und sie sind sehr wichtig im Alltag."
+  },
+  
+  
+  "questions": [
+    {
+      "sentence": "Ich ____ in die Schule.",
+      "options": ["gehe", "esse", "trinke", "spiele"],
+      "correct": 0,
+      "ar": "أنا أذهب إلى المدرسة"
+    },
+    {
+      "sentence": "Du ____ Wasser.",
+      "options": ["trinkst", "gehst", "spielst", "isst"],
+      "correct": 0,
+      "ar": "أنت تشرب الماء"
+    },
+    {
+      "sentence": "Er ____ einen Apfel.",
+      "options": ["isst", "geht", "trinkt", "liest"],
+      "correct": 0,
+      "ar": "هو يأكل تفاحة"
+    },
+    {
+      "sentence": "Wir ____ im Park.",
+      "options": ["spielen", "gehen", "lesen", "trinken"],
+      "correct": 0,
+      "ar": "نحن نلعب في الحديقة"
+    },
+    {
+      "sentence": "Ihr ____ die Hausaufgaben.",
+      "options": ["macht", "geht", "isst", "trinkt"],
+      "correct": 0,
+      "ar": "أنتم تقومون بالواجبات"
+    },
+    {
+      "sentence": "Sie ____ Deutsch.",
+      "options": ["lernen", "essen", "gehen", "trinken"],
+      "correct": 0,
+      "ar": "هم يتعلمون الألمانية"
+    },
+    {
+      "sentence": "Ich ____ Fußball.",
+      "options": ["spiele", "gehe", "trinke", "esse"],
+      "correct": 0,
+      "ar": "أنا ألعب كرة القدم"
+    },
+    {
+      "sentence": "Du ____ im Haus.",
+      "options": ["wohnst", "gehst", "isst", "spielst"],
+      "correct": 0,
+      "ar": "أنت تعيش في البيت"
+    },
+    {
+      "sentence": "Er ____ ein Buch.",
+      "options": ["liest", "geht", "trinkt", "spielt"],
+      "correct": 0,
+      "ar": "هو يقرأ كتاب"
+    },
+    {
+      "sentence": "Wir ____ Wasser.",
+      "options": ["trinken", "gehen", "lesen", "spielen"],
+      "correct": 0,
+      "ar": "نحن نشرب الماء"
+    },
+    {
+      "sentence": "Ich ____ einen Brief.",
+      "options": ["schreibe", "gehe", "trinke", "esse"],
+      "correct": 0,
+      "ar": "أنا أكتب رسالة"
+    },
+    {
+      "sentence": "Du ____ im Garten.",
+      "options": ["arbeitest", "gehst", "trinkst", "isst"],
+      "correct": 0,
+      "ar": "أنت تعمل في الحديقة"
+    },
+    {
+      "sentence": "Er ____ Musik.",
+      "options": ["hört", "geht", "isst", "trinkt"],
+      "correct": 0,
+      "ar": "هو يسمع الموسيقى"
+    },
+    {
+      "sentence": "Wir ____ ein Spiel.",
+      "options": ["spielen", "gehen", "lesen", "trinken"],
+      "correct": 0,
+      "ar": "نحن نلعب لعبة"
+    },
+    {
+      "sentence": "Ihr ____ schnell.",
+      "options": ["lauft", "geht", "isst", "trinkt"],
+      "correct": 0,
+      "ar": "أنتم تركضون بسرعة"
+    },
+    {
+      "sentence": "Sie ____ im Klassenzimmer.",
+      "options": ["sitzen", "gehen", "essen", "trinken"],
+      "correct": 0,
+      "ar": "هم يجلسون في الصف"
+    },
+    {
+      "sentence": "Ich ____ Brot.",
+      "options": ["esse", "gehe", "trinke", "spiele"],
+      "correct": 0,
+      "ar": "أنا آكل خبز"
+    },
+    {
+      "sentence": "Du ____ ein Bild.",
+      "options": ["malst", "gehst", "trinkst", "isst"],
+      "correct": 0,
+      "ar": "أنت ترسم صورة"
+    },
+    {
+      "sentence": "Er ____ nach Hause.",
+      "options": ["geht", "isst", "trinkt", "spielt"],
+      "correct": 0,
+      "ar": "هو يذهب إلى المنزل"
+    },
+    {
+      "sentence": "Wir ____ zusammen.",
+      "options": ["lernen", "gehen", "essen", "trinken"],
+      "correct": 0,
+      "ar": "نحن نتعلم معاً"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "في اللغة الألمانية توجد أزمنة مهمة: المضارع (Präsens) يُستخدم للحاضر، الماضي القريب (Perfekt) يُستخدم للأحداث التي حدثت وانتهت، والمستقبل (Futur I) يُستخدم للتحدث عن المستقبل باستخدام werden + Infinitiv.",
+    "de": "Im Deutschen gibt es wichtige Zeiten: Präsens für die Gegenwart, Perfekt für abgeschlossene Vergangenheit und Futur I für die Zukunft mit werden + Infinitiv."
+  },
+  "questions": [
+    {
+      "sentence": "Ich ____ heute Deutsch.",
+      "options": ["lerne", "gelernt habe", "werde lernen", "lernt"],
+      "correct": 0,
+      "ar": "أنا أتعلم الألمانية اليوم"
+    },
+    {
+      "sentence": "Ich ____ Deutsch gelernt.",
+      "options": ["habe", "werde", "bin", "hast"],
+      "correct": 0,
+      "ar": "أنا تعلمت الألمانية"
+    },
+    {
+      "sentence": "Ich ____ morgen Deutsch lernen.",
+      "options": ["werde", "habe", "bin", "hast"],
+      "correct": 0,
+      "ar": "سأتعلم الألمانية غدًا"
+    },
+    {
+      "sentence": "Du ____ Fußball gespielt.",
+      "options": ["hast", "habe", "werde", "bist"],
+      "correct": 0,
+      "ar": "أنت لعبت كرة القدم"
+    },
+    {
+      "sentence": "Du ____ jetzt Fußball.",
+      "options": ["spielst", "hast gespielt", "wirst spielen", "spielt"],
+      "correct": 0,
+      "ar": "أنت تلعب كرة القدم الآن"
+    },
+    {
+      "sentence": "Du ____ morgen Fußball spielen.",
+      "options": ["wirst", "hast", "bist", "wird"],
+      "correct": 0,
+      "ar": "ستلعب كرة القدم غدًا"
+    },
+    {
+      "sentence": "Er ____ ein Buch gelesen.",
+      "options": ["hat", "ist", "wird", "hast"],
+      "correct": 0,
+      "ar": "هو قرأ كتابًا"
+    },
+    {
+      "sentence": "Er ____ ein Buch.",
+      "options": ["liest", "hat gelesen", "wird lesen", "lesen"],
+      "correct": 0,
+      "ar": "هو يقرأ كتابًا"
+    },
+    {
+      "sentence": "Er ____ morgen ein Buch lesen.",
+      "options": ["wird", "hat", "ist", "werde"],
+      "correct": 0,
+      "ar": "هو سيقرأ كتابًا غدًا"
+    },
+    {
+      "sentence": "Wir ____ Deutsch gelernt.",
+      "options": ["haben", "sind", "werden", "hast"],
+      "correct": 0,
+      "ar": "نحن تعلمنا الألمانية"
+    },
+    {
+      "sentence": "Wir ____ Deutsch.",
+      "options": ["lernen", "haben gelernt", "werden lernen", "lernt"],
+      "correct": 0,
+      "ar": "نحن نتعلم الألمانية"
+    },
+    {
+      "sentence": "Wir ____ morgen Deutsch lernen.",
+      "options": ["werden", "haben", "sind", "werdet"],
+      "correct": 0,
+      "ar": "سنتعلم الألمانية غدًا"
+    },
+    {
+      "sentence": "Ihr ____ im Park gespielt.",
+      "options": ["habt", "seid", "werdet", "hast"],
+      "correct": 0,
+      "ar": "أنتم لعبتم في الحديقة"
+    },
+    {
+      "sentence": "Ihr ____ im Park.",
+      "options": ["spielt", "habt gespielt", "werdet spielen", "spielen"],
+      "correct": 0,
+      "ar": "أنتم تلعبون في الحديقة"
+    },
+    {
+      "sentence": "Ihr ____ morgen im Park spielen.",
+      "options": ["werdet", "habt", "seid", "wird"],
+      "correct": 0,
+      "ar": "ستلعبون في الحديقة غدًا"
+    },
+    {
+      "sentence": "Sie ____ nach Berlin gefahren.",
+      "options": ["sind", "haben", "werden", "seid"],
+      "correct": 0,
+      "ar": "هم ذهبوا إلى برلين"
+    },
+    {
+      "sentence": "Sie ____ in Berlin.",
+      "options": ["wohnen", "sind gefahren", "werden wohnen", "wohnt"],
+      "correct": 0,
+      "ar": "هم يعيشون في برلين"
+    },
+    {
+      "sentence": "Sie ____ morgen nach Berlin fahren.",
+      "options": ["werden", "haben", "sind", "werdet"],
+      "correct": 0,
+      "ar": "سيسافرون إلى برلين غدًا"
+    },
+    {
+      "sentence": "Ich ____ müde.",
+      "options": ["bin", "habe", "werde", "bist"],
+      "correct": 0,
+      "ar": "أنا متعب"
+    },
+    {
+      "sentence": "Ich ____ morgen müde sein.",
+      "options": ["werde", "bin", "habe", "bist"],
+      "correct": 0,
+      "ar": "سأكون متعبًا غدًا"
+    }
+  ]
+}

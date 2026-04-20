@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "في مستوى B1، الحوارات تصبح أكثر تطورًا وتشمل التعبير عن الرأي، استخدام الأزمنة المختلفة مثل الماضي القريب (Perfekt)، والمستقبل، وربط الجمل بأدوات مثل weil, deshalb, obwohl. الهدف هو القدرة على تقديم نفسك والتحدث في مواقف الحياة اليومية والمدرسة والعمل.",
+    "de": "Auf dem Niveau B1 werden Dialoge komplexer. Man verwendet verschiedene Zeiten wie Perfekt und Futur, gibt Meinungen an und verbindet Sätze mit Konnektoren wie weil, deshalb, obwohl. Ziel ist es, sich zu präsentieren und in Alltagssituationen sicher zu kommunizieren."
+  },
+  "questions": [
+    {
+      "sentence": "Reda: Stell dich bitte vor. Ahmed: ____",
+      "ar": "أنا اسمي أحمد وأتيت من مصر.",
+      "options": ["Ich heiße Ahmed und komme aus Ägypten.", "Ich bin Schule gehen.", "Du heißt Ahmed.", "Er bin ich."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was hast du gestern gemacht? Ahmed: ____",
+      "ar": "لقد تعلمت اللغة الألمانية.",
+      "options": ["Ich habe Deutsch gelernt.", "Ich lerne Deutsch morgen.", "Ich bin lernen Deutsch.", "Ich lerne gestern."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Warum lernst du Deutsch? Ahmed: ____",
+      "ar": "لأنني أريد الدراسة في ألمانيا.",
+      "options": ["Weil ich in Deutschland studieren möchte.", "Weil ich bin Schule.", "Weil ich lernen ich.", "Weil ich gestern gehe."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was wirst du morgen machen? Ahmed: ____",
+      "ar": "سأذهب إلى المدرسة.",
+      "options": ["Ich werde zur Schule gehen.", "Ich habe Schule gegangen.", "Ich gehe gestern Schule.", "Ich bin gehen Schule."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wie findest du Deutsch? Ahmed: ____",
+      "ar": "أجد اللغة الألمانية مثيرة للاهتمام.",
+      "options": ["Ich finde Deutsch interessant.", "Ich bin Deutsch gut.", "Ich habe Deutsch.", "Ich gehen Deutsch."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was hast du im Unterricht gelernt? Ahmed: ____",
+      "ar": "لقد تعلمت كلمات جديدة.",
+      "options": ["Ich habe neue Wörter gelernt.", "Ich lerne neue Wörter morgen.", "Ich bin Wörter gelernt.", "Ich habe lernen Wörter."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was machst du in deiner Freizeit? Ahmed: ____",
+      "ar": "ألعب كرة القدم وأستمع إلى الموسيقى.",
+      "options": ["Ich spiele Fußball und höre Musik.", "Ich bin Fußball spielen.", "Ich spiele gestern Fußball.", "Ich habe Musik hören."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Hast du schon gegessen? Ahmed: ____",
+      "ar": "نعم، لقد أكلت.",
+      "options": ["Ja, ich habe gegessen.", "Ja, ich esse morgen.", "Ich bin gegessen.", "Ich habe essen."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wo möchtest du arbeiten? Ahmed: ____",
+      "ar": "أريد أن أعمل كطبيب.",
+      "options": ["Ich möchte als Arzt arbeiten.", "Ich bin arbeiten Arzt.", "Ich habe arbeiten Arzt.", "Ich arbeite gestern Arzt."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was ist dein Ziel? Ahmed: ____",
+      "ar": "هدفي هو الدراسة في ألمانيا.",
+      "options": ["Mein Ziel ist, in Deutschland zu studieren.", "Ich bin Ziel studieren.", "Ich habe Ziel gehen.", "Ich studiere gestern Ziel."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wie oft lernst du Deutsch? Ahmed: ____",
+      "ar": "أدرس كل يوم.",
+      "options": ["Ich lerne jeden Tag.", "Ich habe jeden Tag gelernt.", "Ich bin lernen jeden Tag.", "Ich lerne gestern Tag."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was hast du am Wochenende gemacht? Ahmed: ____",
+      "ar": "التقيت بأصدقائي.",
+      "options": ["Ich habe meine Freunde getroffen.", "Ich treffe morgen Freunde.", "Ich bin treffen Freunde.", "Ich treffe gestern Freunde."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was wirst du im Sommer machen? Ahmed: ____",
+      "ar": "سأسافر إلى ألمانيا.",
+      "options": ["Ich werde nach Deutschland reisen.", "Ich habe reisen Deutschland.", "Ich bin reisen Deutschland.", "Ich reise gestern."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was denkst du über die Schule? Ahmed: ____",
+      "ar": "أعتقد أن المدرسة مهمة.",
+      "options": ["Ich finde die Schule wichtig.", "Ich bin Schule wichtig.", "Ich habe Schule.", "Ich gehen Schule wichtig."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Hast du Hausaufgaben gemacht? Ahmed: ____",
+      "ar": "نعم، لقد أنجزتها.",
+      "options": ["Ja, ich habe sie gemacht.", "Ja, ich mache sie morgen.", "Ich bin gemacht Hausaufgaben.", "Ich habe machen."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Warum bist du müde? Ahmed: ____",
+      "ar": "لأنني درست كثيرًا.",
+      "options": ["Weil ich lange gelernt habe.", "Weil ich lernen morgen.", "Weil ich bin lernen.", "Weil ich gehe Schule."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was machst du jetzt? Ahmed: ____",
+      "ar": "أنا أدرس الألمانية الآن.",
+      "options": ["Ich lerne Deutsch.", "Ich habe gelernt Deutsch.", "Ich bin lernen gestern.", "Ich lerne morgen jetzt."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Welche Sprachen sprichst du? Ahmed: ____",
+      "ar": "أتكلم العربية والألمانية.",
+      "options": ["Ich spreche Arabisch und Deutsch.", "Ich bin Sprachen sprechen.", "Ich habe Sprache.", "Ich sprechen gestern."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Wie lange lernst du schon Deutsch? Ahmed: ____",
+      "ar": "أتعلم الألمانية منذ سنة.",
+      "options": ["Ich lerne seit einem Jahr.", "Ich habe lernen Jahr.", "Ich bin lernen Jahr.", "Ich lerne morgen Jahr."],
+      "correct": 0
+    },
+    {
+      "sentence": "Reda: Was willst du später werden? Ahmed: ____",
+      "ar": "أريد أن أصبح مهندسًا.",
+      "options": ["Ich will Ingenieur werden.", "Ich bin werden Ingenieur.", "Ich habe werden Ingenieur.", "Ich werde gestern Ingenieur."],
+      "correct": 0
+    }
+  ]
+}

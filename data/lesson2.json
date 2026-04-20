@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "في اللغة الألمانية تتطابق الصفة مع الاسم من حيث الجنس (مذكر، مؤنث، محايد) والعدد (مفرد، جمع). الصفة تتغير نهايتها حسب الأداة التي تسبق الاسم (مثل ein, eine, der, die, das).",
+    "de": "Im Deutschen stimmt das Adjektiv mit dem Nomen in Geschlecht (maskulin, feminin, neutral) und Zahl (Singular, Plural) überein. Die Adjektivendung hängt auch vom Artikel vor dem Nomen ab (z. B. ein, eine, der, die, das)."
+  },
+  "questions": [
+    {
+      "sentence": "Der Mann ist ein ____ Mann.",
+      "options": ["großer", "große", "großes", "großen"],
+      "correct": 0,
+      "ar": "الرجل رجل كبير"
+    },
+    {
+      "sentence": "Die Frau ist eine ____ Frau.",
+      "options": ["kluge", "kluger", "kluges", "klugen"],
+      "correct": 0,
+      "ar": "المرأة امرأة ذكية"
+    },
+    {
+      "sentence": "Das Kind ist ein ____ Kind.",
+      "options": ["kleines", "kleiner", "kleine", "kleinen"],
+      "correct": 0,
+      "ar": "الطفل طفل صغير"
+    },
+    {
+      "sentence": "Der Junge ist ein ____ Junge.",
+      "options": ["starker", "starke", "starkes", "starken"],
+      "correct": 0,
+      "ar": "الصبي صبي قوي"
+    },
+    {
+      "sentence": "Die Katze ist eine ____ Katze.",
+      "options": ["schnelle", "schneller", "schnelles", "schnellen"],
+      "correct": 0,
+      "ar": "القطة قطة سريعة"
+    },
+    {
+      "sentence": "Der Hund ist ein ____ Hund.",
+      "options": ["freundlicher", "freundliche", "freundliches", "freundlichen"],
+      "correct": 0,
+      "ar": "الكلب كلب ودود"
+    },
+    {
+      "sentence": "Das Haus ist ein ____ Haus.",
+      "options": ["großes", "großer", "große", "großen"],
+      "correct": 0,
+      "ar": "البيت بيت كبير"
+    },
+    {
+      "sentence": "Die Schule ist eine ____ Schule.",
+      "options": ["moderne", "moderner", "modernes", "modernen"],
+      "correct": 0,
+      "ar": "المدرسة مدرسة حديثة"
+    },
+    {
+      "sentence": "Der Tisch ist ein ____ Tisch.",
+      "options": ["alter", "alte", "altes", "alten"],
+      "correct": 0,
+      "ar": "الطاولة طاولة قديمة"
+    },
+    {
+      "sentence": "Die Stadt ist eine ____ Stadt.",
+      "options": ["schöne", "schöner", "schönes", "schönen"],
+      "correct": 0,
+      "ar": "المدينة مدينة جميلة"
+    },
+    {
+      "sentence": "Das Auto ist ein ____ Auto.",
+      "options": ["schnelles", "schneller", "schnelle", "schnellen"],
+      "correct": 0,
+      "ar": "السيارة سيارة سريعة"
+    },
+    {
+      "sentence": "Der Lehrer ist ein ____ Lehrer.",
+      "options": ["guter", "gute", "gutes", "guten"],
+      "correct": 0,
+      "ar": "المعلم معلم جيد"
+    },
+    {
+      "sentence": "Die Lehrerin ist eine ____ Lehrerin.",
+      "options": ["freundliche", "freundlicher", "freundliches", "freundlichen"],
+      "correct": 0,
+      "ar": "المعلمة معلمة ودودة"
+    },
+    {
+      "sentence": "Das Buch ist ein ____ Buch.",
+      "options": ["interessantes", "interessanter", "interessante", "interessanten"],
+      "correct": 0,
+      "ar": "الكتاب كتاب ممتع"
+    },
+    {
+      "sentence": "Der Stuhl ist ein ____ Stuhl.",
+      "options": ["bequemer", "bequeme", "bequemes", "bequemen"],
+      "correct": 0,
+      "ar": "الكرسي كرسي مريح"
+    },
+    {
+      "sentence": "Die Tasche ist eine ____ Tasche.",
+      "options": ["teure", "teurer", "teures", "teuren"],
+      "correct": 0,
+      "ar": "الحقيبة حقيبة غالية"
+    },
+    {
+      "sentence": "Das Essen ist ein ____ Essen.",
+      "options": ["leckeres", "leckerer", "leckere", "leckeren"],
+      "correct": 0,
+      "ar": "الطعام طعام لذيذ"
+    },
+    {
+      "sentence": "Der Baum ist ein ____ Baum.",
+      "options": ["hoher", "hohe", "hohes", "hohen"],
+      "correct": 0,
+      "ar": "الشجرة شجرة طويلة"
+    },
+    {
+      "sentence": "Die Blume ist eine ____ Blume.",
+      "options": ["rote", "roter", "rotes", "roten"],
+      "correct": 0,
+      "ar": "الزهرة زهرة حمراء"
+    },
+    {
+      "sentence": "Das Zimmer ist ein ____ Zimmer.",
+      "options": ["helles", "heller", "helle", "hellen"],
+      "correct": 0,
+      "ar": "الغرفة غرفة مضيئة"
+    }
+  ]
+}

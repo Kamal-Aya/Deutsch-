@@ -1,0 +1,128 @@
+{
+  "theory": {
+    "ar": "الضمائر في اللغة الألمانية (Pronomen) تُستخدم بدل الأسماء لتجنب التكرار. أهمها: ich, du, er/sie/es, wir, ihr, sie, Sie. تتغير حسب الشخص والعدد.",
+    "de": "Pronomen im Deutschen ersetzen Nomen und vermeiden Wiederholungen. Wichtige Personalpronomen sind: ich, du, er/sie/es, wir, ihr, sie, Sie. Sie verändern sich je nach Person und Zahl."
+  },
+  "questions": [
+    {
+      "sentence": "____ bin müde.",
+      "options": ["Ich", "Du", "Er", "Sie"],
+      "correct": 0,
+      "ar": "أنا متعب"
+    },
+    {
+      "sentence": "____ hast ein Buch.",
+      "options": ["Du", "Ich", "Er", "Wir"],
+      "correct": 0,
+      "ar": "أنت لديك كتاب"
+    },
+    {
+      "sentence": "____ ist Lehrer.",
+      "options": ["Er", "Ich", "Du", "Wir"],
+      "correct": 0,
+      "ar": "هو معلم"
+    },
+    {
+      "sentence": "____ sind Schüler.",
+      "options": ["Wir", "Ich", "Er", "Du"],
+      "correct": 0,
+      "ar": "نحن طلاب"
+    },
+    {
+      "sentence": "____ spielt Fußball.",
+      "options": ["Ihr", "Ich", "Er", "Sie (singular)"],
+      "correct": 0,
+      "ar": "أنتم تلعبون كرة القدم"
+    },
+    {
+      "sentence": "____ wohnen in Berlin.",
+      "options": ["Sie", "Ich", "Du", "Er"],
+      "correct": 0,
+      "ar": "هم يعيشون في برلين"
+    },
+    {
+      "sentence": "____ lerne Deutsch.",
+      "options": ["Ich", "Du", "Er", "Wir"],
+      "correct": 0,
+      "ar": "أنا أتعلم الألمانية"
+    },
+    {
+      "sentence": "____ bist sehr freundlich.",
+      "options": ["Du", "Ich", "Er", "Sie (plural)"],
+      "correct": 0,
+      "ar": "أنت لطيف جدًا"
+    },
+    {
+      "sentence": "____ ist krank.",
+      "options": ["Sie", "Wir", "Ihr", "Ich"],
+      "correct": 0,
+      "ar": "هي مريضة"
+    },
+    {
+      "sentence": "____ haben ein Auto.",
+      "options": ["Wir", "Ich", "Du", "Er"],
+      "correct": 0,
+      "ar": "نحن لدينا سيارة"
+    },
+    {
+      "sentence": "____ habt Zeit.",
+      "options": ["Ihr", "Ich", "Er", "Sie (singular)"],
+      "correct": 0,
+      "ar": "أنتم لديكم وقت"
+    },
+    {
+      "sentence": "____ trinke Wasser.",
+      "options": ["Ich", "Du", "Er", "Wir"],
+      "correct": 0,
+      "ar": "أنا أشرب الماء"
+    },
+    {
+      "sentence": "____ spielt im Park.",
+      "options": ["Er", "Ich", "Wir", "Ihr"],
+      "correct": 0,
+      "ar": "هو يلعب في الحديقة"
+    },
+    {
+      "sentence": "____ sind Lehrer.",
+      "options": ["Sie (plural)", "Ich", "Du", "Er"],
+      "correct": 0,
+      "ar": "هم معلمون"
+    },
+    {
+      "sentence": "____ bist müde.",
+      "options": ["Du", "Ich", "Er", "Wir"],
+      "correct": 0,
+      "ar": "أنت متعب"
+    },
+    {
+      "sentence": "____ ist Student.",
+      "options": ["Er", "Ich", "Du", "Wir"],
+      "correct": 0,
+      "ar": "هو طالب"
+    },
+    {
+      "sentence": "____ gehen nach Hause.",
+      "options": ["Wir", "Ich", "Du", "Er"],
+      "correct": 0,
+      "ar": "نحن نذهب إلى المنزل"
+    },
+    {
+      "sentence": "____ seid freundlich.",
+      "options": ["Ihr", "Ich", "Er", "Sie (singular)"],
+      "correct": 0,
+      "ar": "أنتم ودودون"
+    },
+    {
+      "sentence": "____ lernt schnell.",
+      "options": ["Sie (plural)", "Ich", "Du", "Er"],
+      "correct": 0,
+      "ar": "هم يتعلمون بسرعة"
+    },
+    {
+      "sentence": "____ bin Studentin.",
+      "options": ["Ich", "Du", "Er", "Sie"],
+      "correct": 0,
+      "ar": "أنا طالبة"
+    }
+  ]
+}
